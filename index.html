@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>для тебя ♡</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 25px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.heart {
+    font-size: 45px;
+    color: #e8a0ad;
+    margin-bottom: 35px;
+    animation: pulse 2s infinite;
+}
+
+h1 {
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 40px;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #b77c89;
+    color: #e8b3bd;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+    letter-spacing: 1px;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button:hover {
+    background: #b77c89;
+    color: white;
+}
+
+#message {
+    margin-top: 35px;
+    min-height: 180px;
+    opacity: 0;
+    transition: opacity 1.5s;
+}
+
+#message.show {
+    opacity: 1;
+}
+
+.phrase {
+    font-size: 23px;
+    margin: 13px 0;
+    color: #f0c4cc;
+    animation: appear 1s both;
+}
+
+.translation {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 17px;
+}
+
+.final {
+    margin-top: 25px;
+    color: #d99aa7;
+    font-size: 19px;
+    font-style: italic;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heart">♡</div>
+
+    <h1>кое-что для тебя</h1>
+
+    <p class="subtitle">
+        у меня есть одна маленькая мысль
+    </p>
+
+    <button onclick="showMessage()">
+        нажми сюда
+    </button>
+
+    <div id="message">
+
+        <div class="phrase">я дорожу тобой</div>
+        <div class="translation">русский</div>
+
+        <div class="phrase">I cherish you</div>
+        <div class="translation">английский</div>
+
+        <div class="phrase">Je tiens à toi</div>
+        <div class="translation">французский</div>
+
+        <div class="phrase">Ich schätze dich</div>
+        <div class="translation">немецкий</div>
+
+        <div class="phrase">Te aprecio</div>
+        <div class="translation">испанский</div>
+
+        <div class="phrase">Tengo a cuore te</div>
+        <div class="translation">итальянский</div>
+
+        <div class="phrase">大切に思っているよ</div>
+        <div class="translation">японский</div>
+
+        <div class="phrase">나는 너를 소중하게 생각해</div>
+        <div class="translation">корейский</div>
+
+        <div class="final">
+            и это правда ♡
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function showMessage() {
+    const message = document.getElementById("message");
+    message.classList.add("show");
+
+    document.querySelector("button").innerText = "♡";
+}
+</script>
+
+</body>
+</html>
